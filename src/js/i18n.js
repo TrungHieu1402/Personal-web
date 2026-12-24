@@ -17,6 +17,7 @@ const EN = {
   'nav.projects': 'Projects',
   'nav.experience': 'Experience',
   'nav.contact': 'Contact',
+  'nav.blog': 'Blog',
 
   // Hero
   'hero.meta': 'Code • Design • Share',
