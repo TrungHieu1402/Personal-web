@@ -33,7 +33,7 @@ src/css/main.css         # entry Tailwind + base + components
 src/css/tokens.css       # design tokens (@theme): màu, radius, type scale, motion
 src/css/fonts.css        # Inter Variable, chỉ subset latin / latin-ext / vietnamese
 src/css/animations.css   # scroll reveal, hero entrance, prefers-reduced-motion
-src/js/main.js           # khởi tạo, dialog dự án, năm hiện tại
+src/js/main.js           # khởi tạo, năm hiện tại
 src/js/navigation.js     # header dính + scroll-spy cho nav
 src/js/animations.js     # IntersectionObserver reveal + stagger
 src/js/i18n.js           # chuyển VN / EN (ghi nhớ trong localStorage)
@@ -98,7 +98,7 @@ server {
 - **Nút lên đầu trang** (`src/js/back-to-top.js`): hiện sau khi cuộn 3/4 màn hình (`SHOW_AFTER`), vòng vàng = tiến độ đọc, tự né nội dung footer, tôn trọng reduced-motion.
 - **Motion:** token thời lượng trong `:root` (`--duration-press` 120ms → `--duration-media` 900ms, `--stagger` 80ms) và easing trong `@theme`. Reveal/entrance dùng `@keyframes` trên thuộc tính `translate` để không xung đột với `transform` của hover/press.
 - **Icon:** tên layer trong Figma trùng icon Lucide (`code`, `layout`, `pen-tool`, `book-open`, `arrow-right`), nên dùng SVG từ `lucide-static` 1.55.0 (ISC). Icon mail/phone là Lucide `mail`/`phone`, gần giống vector trong Figma.
-- **Nút "Xem dự án" của Dự án 01:** chưa có trang chi tiết, nên mở một hộp thoại xem ảnh + mô tả. Khi có trang chi tiết, đổi thành link.
+- **Dự án 01 là blog Black Turtle:** nút "Xem dự án" mở https://blackturtle.io.vn ở tab mới. `project-01.jpg` là ảnh chụp trang chủ blog (1968 × 840).
 - **Số điện thoại:** hiển thị đúng như Figma `+ 828127778`; link `tel:+84828127778` là giả định (mã VN). Cần xác nhận.
 - **EN:** Figma không có nội dung tiếng Anh; bản dịch EN trong `src/js/i18n.js` do dev viết, nên duyệt lại.
 - Thêm nhẹ: header dính có nền mờ khi cuộn, scroll-spy, reveal khi cuộn, hover card/nút, quầng sáng vàng rất nhạt sau ảnh hero. Tất cả tắt theo `prefers-reduced-motion`.

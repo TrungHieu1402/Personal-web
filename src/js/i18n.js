@@ -9,7 +9,7 @@ const EN = {
   navLabel: 'Main navigation',
   langLabel: 'Language',
   footerNavLabel: 'Footer links',
-  close: 'Close',
+  newTab: '(opens in a new tab)',
   toTop: 'Scroll to top',
 
   // Điều hướng
@@ -48,9 +48,9 @@ const EN = {
   'projects.title': 'Code written, projects built.',
   'projects.desc': "I'm still updating this section...",
   'projects.featured': 'Featured project',
-  'projects.p1': 'Project 01',
   'projects.p2': 'Project 02',
-  'projects.p1Alt': 'Illustration for Project 01',
+  'projects.p1Alt': 'Black Turtle blog home page',
+  'projects.p1Desc': 'My personal blog about finance, technology and programming. I designed the interface, wrote the Drupal 11 theme and deployed it on my own server.',
   'projects.p2Alt': 'Illustration for Project 02',
   'projects.tbd': 'Project details are being updated: name, role and scope of work.',
 
